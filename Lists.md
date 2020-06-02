@@ -10,3 +10,4 @@ fruits.append("orange")
 ### list.index()
 
 #### Index Example
+index = fruits.index('cherry')
