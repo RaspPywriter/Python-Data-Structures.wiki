@@ -26,5 +26,36 @@ Example 3
 thislist = ["apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
 print(thislist[:4])
 
+### Changes a list element
+Changes banana to blackcurrant
+thislist = ["apple", "banana", "cherry"]
+thislist[1] = "blackcurrant"
+
+### Insert an Item into a List
+Insert takes two parameters, and index (where to put the value) and the value itself.
+thislist.insert(2, "orange")
+
+### Extending a list
+Original language list
+language = ['French', 'English']
+
+language list 2
+language1 = ['Spanish', 'Portuguese']
+
+appending language1 elements to language
+language.extend(language1)
+
+Language List: ['French', 'English', 'Spanish', 'Portuguese']
+
+### Remove an item from a list
+animals list
+animals = ['cat', 'dog', 'rabbit', 'guinea pig']
+
+'rabbit' is removed
+animals.remove('rabbit')
+
+Updated animals List
+print('Updated animals list: ', animals)
+
 
 
