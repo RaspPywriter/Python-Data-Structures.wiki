@@ -54,14 +54,24 @@ Language List: ['French', 'English', 'Spanish', 'Portuguese']
 ### list.remove()
 
 #### Remove an item from a list
-animals list
+
 animals = ['cat', 'dog', 'rabbit', 'guinea pig']
 
-'rabbit' is removed
 animals.remove('rabbit')
 
-Updated animals List
-print('Updated animals list: ', animals)
+### list.sort()
 
+Sort the items of the list in place alphabetically.
 
+#### Examples
+
+list.sort(reverse=True) --> reverse sort (descending order)
+
+### list.reverse()
+
+Reverse the elements of the list in place.
+
+### list.copy()
+
+Return a shallow copy of the list. Equivalent to a[:].
 
