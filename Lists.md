@@ -1,15 +1,16 @@
 ## List Methods
 Lists are a collection which is ordered and changeable.
 
-### list.append()
+### list.append() 
+
 Append adds to a list
 
 #### Append Example
 fruits = ['apple', 'banana', 'cherry']
 fruits.append("orange")
 
-### List Index
-list.index()
+### list.index()
+
 The index method returns the first value found.
 #### Index Example
 index = fruits.index('cherry')
