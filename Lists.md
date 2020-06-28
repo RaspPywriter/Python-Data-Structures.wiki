@@ -36,7 +36,10 @@ thislist[1] = "blackcurrant"
 Insert takes two parameters, and index (where to put the value) and the value itself.
 thislist.insert(2, "orange")
 
-### Extending a list
+
+###list.extend()
+
+#### Extending a list
 Original language list
 language = ['French', 'English']
 
@@ -48,7 +51,9 @@ language.extend(language1)
 
 Language List: ['French', 'English', 'Spanish', 'Portuguese']
 
-### Remove an item from a list
+### list.remove()
+
+#### Remove an item from a list
 animals list
 animals = ['cat', 'dog', 'rabbit', 'guinea pig']
 
