@@ -5,21 +5,21 @@ Turns a string into all lowercase letters
 #### Example
 a.lower()
 
-### string.upper()
+### string_name.lower()
 
 Turns a string into all uppercase letters
 
 #### Example
-a.upper()
+string_name.upper()
 
 ### string.replace("what to replace", "replace to this")
 
 #### Example
 
-a = "Hello, World!"
-print(a.replace("H", "J"))
+s_name = "Test Subject"
+s_name.replace("T", "J") --> becomes s_name = "Jest Subject" 
 
 ### string.split()
 
-a = "Hello, World!"
-print(a.split(",")) # returns ['Hello', ' World!']
+s_name = "Two, Words"
+s_name.split(",") --> splits the string into a list with two elements: ['Two', ' Words']
