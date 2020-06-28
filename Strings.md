@@ -23,3 +23,14 @@ s_name.replace("T", "J") --> becomes s_name = "Jest Subject"
 
 s_name = "Two, Words"
 s_name.split(",") --> splits the string into a list with two elements: ['Two', ' Words']
+
+The format() method takes the passed arguments, formats them, and places them in the string where the placeholders {} are:
+
+### format()
+
+The format() method can be used to insert numbers into strings.
+
+#### Example:
+age = 36
+txt = "My name is John, and I am {}"
+print(txt.format(age))
